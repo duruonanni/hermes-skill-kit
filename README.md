@@ -1,6 +1,12 @@
 # Hermes Agent Skills — Community Edition
 
-Two community-vetted skills for [Hermes Agent](https://hermes-agent.nousresearch.com/), the self-improving AI agent by Nous Research.
+> **已归档 / Archived (2026-11-29)** —— 本仓库是 2026-06 的历史快照，作者不再维护，代码与说明都可能已经过时。
+> 后续的 Skill 包改在 [duruonanni/my_hermes_incubate_skills](https://github.com/duruonanni/my_hermes_incubate_skills) 发布：
+> 每个目录是一个可以单独拿走的包，带人读页、脱敏自检脚本与 CI。
+> This repo is an archived snapshot. New skill packages live in
+> [duruonanni/my_hermes_incubate_skills](https://github.com/duruonanni/my_hermes_incubate_skills).
+
+Three community-vetted skills for [Hermes Agent](https://hermes-agent.nousresearch.com/), the self-improving AI agent by Nous Research.
 
 | Skill | Description | Codex Score | Status |
 |-------|-------------|:-----------:|:------:|
